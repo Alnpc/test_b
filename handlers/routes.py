@@ -62,3 +62,4 @@ async def subscribers_cmd(message: Message):
         text += f'{uid}\n'
 
     await message.answer(text)
+

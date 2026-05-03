@@ -8,6 +8,7 @@ from handlers.routes import router, notifier
 load_dotenv()
 TOKEN = getenv('BOT_TOKEN')
 
+
 dp = Dispatcher()
 dp.include_router(router)
 
